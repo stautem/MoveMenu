@@ -1,19 +1,19 @@
 # MoveMenu
 
-A no-frills gym reference: pick a plan, see the day's categories and sets/reps, tap a category to see movement options and how to do them. No login, no logging, no app. Just a page to check on your phone at the gym or print out.
+A no-frills gym reference: pick a plan, see the day's categories and sets and reps, and tap a category for movement options and how to do them. No login and no logging. Check it on your phone at the gym, or print it.
 
-Real names are never used anywhere in this repo. Plans are labeled generically (`Plan A`, `Plan B`), not tied to any person.
+**Live:** <https://stautem.github.io/MoveMenu/>
 
-## Editing content
+## Run
 
-Everything is hand-written HTML, no build step:
+Open `index.html`. There is no build step and there are no tests.
 
-- `index.html`: landing page, links to each plan
-- `plan-a.html` / `plan-b.html`: one page per plan
-- `styles.css`: shared screen + print styles
+## Edit
 
-To change a workout split, edit the `<table class="split">` rows. To change the movements available for a category, edit the matching `<div class="card">` section further down the same page. Each movement has a `watch demo` link (`class="demo-link"`) pointing to a verified exercise demonstration; swap it out or add an image/GIF alongside it if you have your own media later.
+In `plan-a.html` and `plan-b.html`, the `<table class="split">` rows set the workout split, and each `<div class="card">` below lists the movements for one category. Each movement's demo link should open without a login and show the movement being done.
 
-## Printing
+To print, open a plan and use Print or Save as PDF. The print styles drop the navigation, avoid splitting a card across pages, and write out each demo link.
 
-Open a plan page in a browser and use Print (or Save as PDF). A print stylesheet strips the navigation, keeps each category on a clean page, and prints the demo link's full URL next to it since it isn't clickable on paper.
+## Publish
+
+Push to `main`. GitHub Pages publishes it.
